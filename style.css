@@ -1,0 +1,36 @@
+
+body{
+    background:#00f5f5;
+    font-family:"Times New Roman";
+}
+
+h1{
+    text-align:center;
+}
+
+table{
+    border-collapse:collapse;
+    margin:auto;
+}
+
+td{
+    width:55px;
+    height:55px;
+    border-radius: 3px;
+    border:2px solid black;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* COLORS */
+.alkali{background:#ffe699;}
+.alkaline{background:#f4b183;}
+.transition{background:#f8cbad;}
+.post{background:#d5a6bd;}
+.metalloid{background:#ffff00;}
+.nonmetal{background:#ff9933;}
+.halogen{background:#92d050;}
+.noble{background:#e2f0d9;}
+.lanth{background:#a9d18e;}
+.actin{background:#5b9bd5;}
+.empty{border:none;background:none;}
